@@ -1,5 +1,6 @@
-Current code implementation logic
+# Current code implementation logic
 
+On Zhenfeng's side:
 [[image]](https://raw.githubusercontent.com/xianglinyang/tensorboardVis/master/Overall%20structure.png)
 
 On Tensorboard side
