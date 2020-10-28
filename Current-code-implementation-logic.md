@@ -26,6 +26,7 @@ Tensorboard side:
 * Revert `scatterPlot.ts`'s `scene` to be private
 * Tensorboard's plugin now not responsive after updating.
 * Optimize Tensorboard's waiting page(when wait for Deepview's response)
+* Stretch of background 
 
 Deepview side:
 * Try to omit the step of saving background. Try to return its base64 value directly
